@@ -1,0 +1,131 @@
+// ============================================
+// 梦幻粉色主题自定义样式
+// ============================================
+
+// 基础颜色变量
+$pink-light = #FFF0F5;      // 浅粉色背景
+$pink-soft = #FFB6C1;       // 柔和粉色
+$pink-main = #FF69B4;       // 主粉色
+$pink-deep = #FF1493;       // 深粉色
+$pink-gold = #FFD700;       // 金色点缀
+
+// 覆盖主题颜色
+:root {
+  --body-bg-color: #FFF0F5;
+  --content-bg-color: rgba(255, 255, 255, 0.9);
+  --text-color: #5D4E6D;
+  --selection-bg: #FF69B4;
+  --selection-color: white;
+  --link-color: #FF69B4;
+  --link-hover-color: #FF1493;
+  --theme-color: #ffd9df;
+}
+
+// 头部装饰条渐变
+.header-inner {
+  background: linear-gradient(90deg, #FFB6C1, #FF69B4, #FFD700, #FF69B4, #FFB6C1);
+  background-size: 300% 100%;
+  animation: rainbow 8s ease infinite;
+}
+
+@keyframes rainbow {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+// 导航菜单悬停效果
+.menu-item a:hover {
+  color: #FF1493;
+  text-shadow: 0 0 10px rgba(255, 105, 180, 0.5);
+}
+
+// 文章卡片样式
+.post-body {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(255, 182, 193, 0.3);
+}
+
+// 标签云颜色渐变
+.tag-cloud a {
+  color: #FF69B4;
+  
+  &:hover {
+    color: #FF1493;
+    background: rgba(255, 182, 193, 0.3);
+    transform: scale(1.05);
+  }
+}
+
+// 回到顶部按钮
+.back-to-top {
+  background: linear-gradient(135deg, #FFB6C1, #FF69B4);
+  border-radius: 50%;
+  
+  &:hover {
+    box-shadow: 0 0 20px rgba(255, 105, 180, 0.6);
+  }
+}
+
+// 侧边栏头像装饰
+.site-author-image {
+  border: 3px solid #FFB6C1;
+  box-shadow: 0 0 15px rgba(255, 105, 180, 0.4);
+}
+
+// 文字装饰
+.site-title {
+  background: linear-gradient(90deg, #FF69B4, #FF1493);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+// 引用块样式
+blockquote {
+  border-left: 4px solid #FF69B4;
+  background: rgba(255, 240, 245, 0.5);
+}
+
+// 按钮样式
+.btn {
+  background: linear-gradient(135deg, #FFB6C1, #FF69B4);
+  border: none;
+  color: white;
+  
+  &:hover {
+    background: linear-gradient(135deg, #FF69B4, #FF1493);
+    box-shadow: 0 4px 15px rgba(255, 105, 180, 0.4);
+  }
+}
+
+// 侧边栏背景
+.sidebar-inner {
+  background: rgba(255, 182, 193, 0.1);
+  border-radius: 10px;
+}
+
+// 文章标题颜色
+.post-title a {
+  color: #FF69B4;
+  
+  &:hover {
+    color: #FF1493;
+    text-decoration: none;
+  }
+}
+
+// 分页按钮
+.pagination .page-number {
+  color: #FF69B4;
+  
+  &:hover {
+    background: rgba(255, 182, 193, 0.3);
+  }
+}
+
+.pagination .current {
+  background: #FF69B4;
+  color: white;
+}

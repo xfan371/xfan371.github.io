@@ -1,0 +1,17 @@
+<dialog id="lookup" aria-label="全站搜索">
+  <div class="row"><label for="query">搜一搜</label><button id="search-close" aria-label="关闭搜索">关闭 ×</button></div>
+  <input type="search" id="query" autocomplete="off" placeholder="文章、正文或测试名称" />
+  <small id="matches" aria-live="polite"></small>
+  <% for (const [key,title,words] of [['types','16 型人格 · A/T 版','MBTI 16型 偏好探索 人格测试'],['ipip','大五人格 · IPIP','量表 自评 心理'],['weather','你的内心天气预报','趣味 心情'],['bug','你是哪一种 Bug？','趣味 计算机'],['color','如果灵魂有颜色','趣味 色彩']]) { %>
+    <a href="/tests/#<%= key %>" data-words="<%= words %>"><small>测测</small> <%= title %></a>
+  <% } %>
+  <% for (const [key,title,words] of [['stress','压力下的反应','N6'],['discipline','任务启动与自律','C5 拖延'],['efficacy','自我效能','C1']]) { %>
+    <a href="/tests/#<%= key %>" data-words="心理自评 IPIP <%= words %>"><small>测测</small> <%= title %></a>
+  <% } %>
+  <% for (const [key,title,words] of [['wheel','选择转盘','随机 抽签 今天吃什么'],['timer','专注计时','番茄钟 倒计时'],['palette','配色板','颜色 生成器 HEX']]) { %>
+    <a href="/play/#<%= key %>" data-words="<%= words %>"><small>玩玩</small> <%= title %></a>
+  <% } %>
+  <% site.posts.sort('date',-1).each(function(p){ %>
+    <a href="<%= url_for(p.path) %>" data-words="<%= strip_html(p.content).replace(/\s+/g,' ') %>"><small>写写</small> <%= p.title %></a>
+  <% }) %>
+</dialog>

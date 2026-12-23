@@ -1,0 +1,1 @@
+<% entries.each(function(entry){ %><a class="postlink" href="<%= url_for(entry.path) %>"><time><%= date(entry.date,'YYYY.MM.DD') %></time><strong><%= entry.title %></strong><span>↗</span></a><% }) %>

@@ -1,0 +1,11 @@
+<h1>玩玩</h1><p>先解决吃什么，再决定要不要学习。</p>
+<div class="filters" role="group" aria-label="工具"><button data-tool="wheel">选择转盘</button><button data-tool="timer">专注计时</button><button data-tool="palette">配色板</button></div>
+<section class="workbench" id="wheel"><div class="wheel-layout"><div><div class="dial"><div id="disc"></div></div><output id="pick" aria-live="polite">今天吃什么？</output></div><div><label for="choicesList">写下选项，每行一个</label><textarea id="choicesList" maxlength="600" rows="6">牛肉面
+黄焖鸡
+麻辣烫
+盖浇饭
+馄饨
+水饺</textarea><small>2–12 个不同选项，重复项只算一次。盘面只显示前四个字。</small><div class="row"><button id="spin" class="pink">转一下</button><button id="food">恢复菜单</button></div></div></div></section>
+<section class="workbench" id="timer" hidden><p id="clockState" aria-live="polite">今天先做一件小事。</p><output id="digits" aria-live="off">25:00</output><div class="presets"><button data-min="5">休息 5 分</button><button data-min="25">专注 25 分</button><button data-min="45">专注 45 分</button></div><div class="clock-actions"><button id="run" class="pink">开始</button><button id="reset">重置</button></div><small>可在这三个工具之间切换。刷新或离开本页会结束计时。</small></section>
+<section class="workbench" id="palette" hidden><label for="baseColor">挑一个喜欢的颜色　<input id="baseColor" type="color" value="#cf7295"></label><p>从浅到深调五种色阶，点一下就能复制色值。</p><div id="tones"></div><div class="row"><button id="shuffle" class="pink">换个颜色</button><output id="copyState" aria-live="polite"></output></div></section>
+<script src="/play.js"></script>

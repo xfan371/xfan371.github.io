@@ -1,0 +1,27 @@
+<section class="hero">
+        <div class="intro">
+          <button id="motto" title="换一句" aria-live="polite"><i>Just for fun.</i> <span aria-hidden="true">↻</span></button>
+          <h1>随便逛逛吧！</h1>
+          <p>
+            这里有几篇随笔、一些小测试，<br />还有一堆本来只打算花五分钟做的东西。
+          </p>
+        </div>
+        <button id="random">随机玩一个 ↗</button>
+      </section>
+      
+<section class="home-block play" aria-labelledby="play-title">
+  <div class="block-heading">
+    <h2 id="play-title">测测</h2><small>今天想知道点什么？</small>
+    <a class="more" href="/tests/">全部测试 →</a>
+  </div>
+<div id="cards"><a class="card" href="/tests/#types"><small>偏好探索 · 35 题</small><strong>16 型人格 · A/T 版 ↗</strong><small>你会先看例子，还是先找规律？</small></a><a class="card" href="/tests/#weather"><small>趣味 · 5 题</small><strong>你的内心天气预报 ↗</strong><small>最近的心情是什么天气？</small></a><a class="card" href="/tests/#ipip"><small>量表自评 · 50 题</small><strong>大五人格 · IPIP ↗</strong><small>从五个维度看平时的自己。</small></a></div></section>
+<section class="home-block tools"><div class="block-heading"><h2>玩玩</h2><small>给犹豫和发呆留点时间。</small><a class="more" href="/play/">全部工具 →</a></div>
+<div class="tool-links"><a href="/play/#wheel">选择转盘 ↗</a><a href="/play/#timer">专注计时 ↗</a><a href="/play/#palette">配色板 ↗</a></div></section>
+<section class="home-block writing" aria-labelledby="writing-title">
+  <div class="block-heading">
+    <h2 id="writing-title">写写</h2><small>有时写代码，有时写废话。</small>
+    <a class="more" href="/archives/">全部文章 →</a>
+  </div>
+  <%- partial('_list',{entries:page.posts.limit(4)}) %>
+</section>
+<script>document.querySelector('#random').onclick=()=>{location.href='/tests/#'+['weather','bug','color'][Math.floor(Math.random()*3)]}</script>

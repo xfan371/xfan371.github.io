@@ -1,0 +1,23 @@
+<h1>测测</h1><p>想认真了解自己，或者只是好奇自己是哪一种 Bug？</p><div class="filters" role="group" aria-label="选择测试分类">
+<button aria-pressed="true" data-group="all">全部</button><button aria-pressed="false" data-group="traits">人格探索</button><button aria-pressed="false" data-group="mind">心理自评</button><button aria-pressed="false" data-group="fun">随便玩玩</button></div>
+<section class="home-block writing" id="traits"><div class="block-heading"><h2>人格探索</h2><small>仅做自我观察，不用于诊断。</small></div><button class="scale" id="types">
+          <span>偏好探索</span><strong>16 型人格 · A/T 版</strong
+          ><small>35 题　/　MBTI 风格 · 非官方</small><b>→</b>
+        </button>
+        <button class="scale" id="ipip">
+          <span>量表自评</span><strong>大五人格 · IPIP</strong
+          ><small>50 题　/　中文试译</small><b>→</b>
+        </button>
+      </section>
+<section class="home-block mind" id="mind">
+ <div class="block-heading"><h2>心理自评</h2><small>IPIP 公开题组 · 中文试译</small></div>
+ <div id="facets"></div>
+ <details class="references"><summary>还想了解生活满意度与幸福感？</summary><p>下列中文原表由 Ed Diener 的网站收录，需联网打开。本站不收集答案。</p><p><a target="_blank" rel="noopener" href="https://eddiener.com/wp-content/uploads/2025/02/SWLS_Chinese.pdf">生活满意度 SWLS · 5 题 ↗</a>　<a target="_blank" rel="noopener" href="https://eddiener.com/wp-content/uploads/2025/02/FS_Chinese.pdf">心理繁荣感 FS · 8 题 ↗</a></p></details>
+</section><section class="home-block" id="fun"><div class="block-heading"><h2>随便玩玩</h2><small>五道题，换个心情。</small><button class="more" id="random">随机玩一个 ↗</button></div><div id="cards"></div></section><dialog aria-label="测测研究所">
+      <button class="close" aria-label="关闭">×</button>
+      <div id="panel"></div>
+    </dialog>
+    <script src="/quiz.js"></script>
+    <script src="/ipip.js"></script>
+    <script src="/types.js"></script>
+  <script src="/mind.js"></script><script src="/open.js"></script>
